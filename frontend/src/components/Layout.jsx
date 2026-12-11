@@ -209,7 +209,7 @@ export default function Layout() {
               <div className="hidden xl:block">
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-xs font-medium text-[#E6FFFA]">
                   <Sparkles className="h-3 w-3 text-[#FDE68A]" />
-                  Demo Data • Handmade Eco-Bags
+                  Handmade Eco-Bags Cluster
                 </span>
               </div>
             </div>
