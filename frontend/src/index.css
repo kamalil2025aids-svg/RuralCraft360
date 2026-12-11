@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f6f8fa;
+    color: #111827;
+    font-family: 'Inter', 'Noto Sans Tamil', 'Segoe UI', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  .font-editorial {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer components {
+  .earthy-card {
+    @apply rounded-2xl border border-[#E5E7EB] bg-white text-[#111827] shadow-[0_1px_3px_rgba(16,24,40,0.06),0_1px_2px_rgba(16,24,40,0.04)] transition-all duration-200 hover:border-[#D1D5DB] hover:shadow-[0_10px_24px_-6px_rgba(15,23,42,0.09)];
+  }
+
+  .earthy-input {
+    @apply w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2 text-sm text-[#111827] placeholder-[#9CA3AF] transition focus:border-[#0F766E] focus:outline-none focus:ring-2 focus:ring-[#0F766E]/15;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0D625B] active:scale-[0.985] disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#D1D5DB] bg-white px-4 py-2 text-sm font-medium text-[#374151] shadow-sm transition hover:bg-[#F9FAFB] hover:border-[#9CA3AF] active:scale-[0.985] disabled:opacity-50;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#DC2626] px-3.5 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-[#B91C1C] active:scale-[0.985] disabled:opacity-50;
+  }
+}
+
+@keyframes fadeRowUp {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+tbody tr {
+  animation: fadeRowUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+tbody tr:nth-child(1) { animation-delay: 0.02s; }
+tbody tr:nth-child(2) { animation-delay: 0.04s; }
+tbody tr:nth-child(3) { animation-delay: 0.06s; }
+tbody tr:nth-child(4) { animation-delay: 0.08s; }
+tbody tr:nth-child(5) { animation-delay: 0.1s; }
+tbody tr:nth-child(6) { animation-delay: 0.12s; }
+tbody tr:nth-child(7) { animation-delay: 0.14s; }
+tbody tr:nth-child(8) { animation-delay: 0.16s; }
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .earthy-card {
+    box-shadow: none !important;
+  }
+}

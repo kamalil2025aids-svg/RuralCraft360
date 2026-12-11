@@ -1,0 +1,12 @@
+{
+  "name": "rural-manufacturing-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Powered Rural Manufacturing ERP & Artisan Management Platform",
+  "scripts": {
+    "seed": "cd backend && node src/seed/seedData.js",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:ai": "cd ai-service && python -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload"
+  }
+}
